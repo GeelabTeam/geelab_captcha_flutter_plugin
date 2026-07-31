@@ -1,0 +1,78 @@
+{
+  "pluginInfo": {
+    "name": "geelab_flutter_plugin",
+    "version": "0.0.1",
+    "description": "Flutter bridge for GeeLab CAPTCHA SDK",
+    "channel": "geelab_flutter_plugin",
+    "androidMinSdk": 21,
+    "iosMinVersion": "9.0"
+  },
+  "methods": [
+    {
+      "name": "getPlatformVersion",
+      "description": "Returns the installed native GeeLab CAPTCHA SDK version.",
+      "parameters": [],
+      "returnType": "String",
+      "returnDescription": "Native SDK version string.",
+      "platform": "both",
+      "async": true,
+      "errorCodes": []
+    },
+    {
+      "name": "initWithCaptcha",
+      "description": "Creates a CAPTCHA session using a CAPTCHA ID and optional configuration.",
+      "parameters": [
+        {
+          "name": "captchaId",
+          "type": "String",
+          "description": "GeeLab CAPTCHA ID.",
+          "required": true
+        },
+        {
+          "name": "config",
+          "type": "Map",
+          "description": "Optional serialized session configuration.",
+          "required": false
+        }
+      ],
+      "returnType": "void",
+      "platform": "both",
+      "async": true,
+      "errorCodes": []
+    },
+    {
+      "name": "verify",
+      "description": "Starts the initialized CAPTCHA session.",
+      "parameters": [],
+      "returnType": "void",
+      "platform": "both",
+      "async": true,
+      "errorCodes": []
+    },
+    {
+      "name": "close",
+      "description": "Cancels the current CAPTCHA session.",
+      "parameters": [],
+      "returnType": "void",
+      "platform": "both",
+      "async": true,
+      "errorCodes": []
+    },
+    {
+      "name": "configurationChanged",
+      "description": "Forwards Android configuration changes to the CAPTCHA client.",
+      "parameters": [
+        {
+          "name": "newConfig",
+          "type": "Map",
+          "description": "Serialized configuration-change payload.",
+          "required": false
+        }
+      ],
+      "returnType": "void",
+      "platform": "android",
+      "async": true,
+      "errorCodes": []
+    }
+  ]
+}

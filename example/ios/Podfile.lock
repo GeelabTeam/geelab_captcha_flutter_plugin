@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - geelab_flutter_plugin (0.0.1):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - geelab_flutter_plugin (from `.symlinks/plugins/geelab_flutter_plugin/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  geelab_flutter_plugin:
+    :path: ".symlinks/plugins/geelab_flutter_plugin/ios"
+
+SPEC CHECKSUMS:
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  geelab_flutter_plugin: ea591a1831c3d2cf8cfb9261a327afcbbcf27cb4
+
+PODFILE CHECKSUM: 6e700dec67e6deac9b1c69bb14c49a2217a12d15
+
+COCOAPODS: 1.17.0

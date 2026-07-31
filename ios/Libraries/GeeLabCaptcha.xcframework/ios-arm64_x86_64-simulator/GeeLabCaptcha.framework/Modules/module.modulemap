@@ -1,0 +1,6 @@
+framework module GeeLabCaptcha {
+  umbrella header "GeeLabCaptcha.h"
+  export *
+
+  module * { export * }
+}
