@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:geelab_flutter_plugin/geelab_enum.dart';
-import 'package:geelab_flutter_plugin/geelab_session_configuration.dart';
+import 'package:geelab_captcha_flutter_plugin/geelab_enum.dart';
+import 'package:geelab_captcha_flutter_plugin/geelab_session_configuration.dart';
 
 void main() {
   test('serializes configured session values', () {

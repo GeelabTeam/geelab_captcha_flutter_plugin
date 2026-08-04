@@ -1,6 +1,6 @@
-# geelab_flutter_plugin_example
+# geelab_captcha_flutter_plugin_example
 
-Demonstrates how to use the geelab_flutter_plugin plugin.
+Demonstrates how to use the geelab_captcha_flutter_plugin plugin.
 
 ## Getting Started
 

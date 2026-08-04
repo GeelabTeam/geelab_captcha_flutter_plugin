@@ -6,15 +6,15 @@ import 'geelab_session_configuration.dart';
 
 typedef GeeLabEventHandler = void Function(Map<String, dynamic> event);
 
-class GeeLabFlutterPlugin {
-  GeeLabFlutterPlugin(String captchaId, [GeeLabSessionConfiguration? config]) {
+class GeelabCaptchaFlutterPlugin {
+  GeelabCaptchaFlutterPlugin(String captchaId, [GeeLabSessionConfiguration? config]) {
     _channel.invokeMethod<void>('initWithCaptcha', <String, dynamic>{
       'captchaId': captchaId,
       if (config != null) 'config': config.toMap(),
     });
   }
 
-  static const MethodChannel _channel = MethodChannel('geelab_flutter_plugin');
+  static const MethodChannel _channel = MethodChannel('geelab_captcha_flutter_plugin');
 
   static Future<String?> get platformVersion =>
       _channel.invokeMethod<String>('getPlatformVersion');

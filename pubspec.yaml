@@ -1,4 +1,4 @@
-name: geelab_flutter_plugin
+name: geelab_captcha_flutter_plugin
 description: "Geelab Captcha Flutter plugin project."
 version: 0.0.1
 homepage:
@@ -35,10 +35,10 @@ flutter:
   plugin:
     platforms:
       android:
-        package: tech.geelab.captcha.geelab_flutter_plugin
-        pluginClass: GeelabFlutterPlugin
+        package: tech.geelab.captcha.geelab_captcha_flutter_plugin
+        pluginClass: GeelabCaptchaFlutterPlugin
       ios:
-        pluginClass: GeelabFlutterPlugin
+        pluginClass: GeelabCaptchaFlutterPlugin
 
   # To add assets to your plugin package, add an assets section, like this:
   # assets:

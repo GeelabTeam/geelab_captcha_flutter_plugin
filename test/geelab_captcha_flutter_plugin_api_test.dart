@@ -1,12 +1,12 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:geelab_flutter_plugin/geelab_flutter_plugin.dart';
-import 'package:geelab_flutter_plugin/geelab_session_configuration.dart';
+import 'package:geelab_captcha_flutter_plugin/geelab_captcha_flutter_plugin.dart';
+import 'package:geelab_captcha_flutter_plugin/geelab_session_configuration.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  const channel = MethodChannel('geelab_flutter_plugin');
+  const channel = MethodChannel('geelab_captcha_flutter_plugin');
   final calls = <MethodCall>[];
 
   setUp(() {
@@ -27,11 +27,11 @@ void main() {
   });
 
   test('gets platform version from the GeeLab channel', () async {
-    expect(await GeeLabFlutterPlugin.platformVersion, '1.8.11');
+    expect(await GeelabCaptchaFlutterPlugin.platformVersion, '1.8.11');
   });
 
   test('constructor sends captcha ID and configuration', () async {
-    GeeLabFlutterPlugin(
+    GeelabCaptchaFlutterPlugin(
       'captcha-id',
       GeeLabSessionConfiguration()..language = 'en',
     );

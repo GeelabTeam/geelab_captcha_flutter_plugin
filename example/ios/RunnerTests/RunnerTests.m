@@ -3,7 +3,7 @@
 #import <XCTest/XCTest.h>
 
 
-@import geelab_flutter_plugin;
+@import geelab_captcha_flutter_plugin;
 
 // This demonstrates a simple unit test of the Objective-C portion of this plugin's implementation.
 //
@@ -16,7 +16,7 @@
 @implementation RunnerTests
 
 - (void)testExample {
-  GeelabFlutterPlugin *plugin = [[GeelabFlutterPlugin alloc] init];
+  GeelabCaptchaFlutterPlugin *plugin = [[GeelabCaptchaFlutterPlugin alloc] init];
 
   FlutterMethodCall *call = [FlutterMethodCall methodCallWithMethodName:@"getPlatformVersion"
                                                               arguments:nil];

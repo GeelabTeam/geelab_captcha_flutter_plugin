@@ -1,4 +1,4 @@
-package tech.geelab.captcha.geelab_flutter_plugin_example
+package tech.geelab.captcha.geelab_captcha_flutter_plugin_example
 
 import android.content.res.Configuration
 import android.os.Bundle

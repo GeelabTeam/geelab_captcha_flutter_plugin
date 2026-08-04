@@ -1,12 +1,12 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:geelab_flutter_plugin/geelab_flutter_plugin_method_channel.dart';
+import 'package:geelab_captcha_flutter_plugin/geelab_captcha_flutter_plugin_method_channel.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  MethodChannelGeelabFlutterPlugin platform = MethodChannelGeelabFlutterPlugin();
-  const MethodChannel channel = MethodChannel('geelab_flutter_plugin');
+  MethodChannelGeelabCaptchaFlutterPlugin platform = MethodChannelGeelabCaptchaFlutterPlugin();
+  const MethodChannel channel = MethodChannel('geelab_captcha_flutter_plugin');
 
   setUp(() {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger.setMockMethodCallHandler(

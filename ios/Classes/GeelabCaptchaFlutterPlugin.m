@@ -1,15 +1,15 @@
-#import "GeelabFlutterPlugin.h"
+#import "GeelabCaptchaFlutterPlugin.h"
 
-@interface GeelabFlutterPlugin () <GeeLabCaptchaSessionTaskDelegate>
+@interface GeelabCaptchaFlutterPlugin () <GeeLabCaptchaSessionTaskDelegate>
 @property(nonatomic, strong) GeeLabCaptchaSession *captchaSession;
 @property(nonatomic, strong) FlutterMethodChannel *channel;
 @end
 
-@implementation GeelabFlutterPlugin
+@implementation GeelabCaptchaFlutterPlugin
 
 + (void)registerWithRegistrar:(NSObject<FlutterPluginRegistrar>*)registrar {
-  FlutterMethodChannel *channel = [FlutterMethodChannel methodChannelWithName:@"geelab_flutter_plugin" binaryMessenger:[registrar messenger]];
-  GeelabFlutterPlugin *instance = [[GeelabFlutterPlugin alloc] init];
+  FlutterMethodChannel *channel = [FlutterMethodChannel methodChannelWithName:@"geelab_captcha_flutter_plugin" binaryMessenger:[registrar messenger]];
+  GeelabCaptchaFlutterPlugin *instance = [[GeelabCaptchaFlutterPlugin alloc] init];
   instance.channel = channel;
   [registrar addMethodCallDelegate:instance channel:channel];
 }

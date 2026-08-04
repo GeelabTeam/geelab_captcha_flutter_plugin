@@ -1,3 +1,3 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-  package="tech.geelab.captcha.geelab_flutter_plugin">
+  package="tech.geelab.captcha.geelab_captcha_flutter_plugin">
 </manifest>

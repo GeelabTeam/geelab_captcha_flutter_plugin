@@ -1,5 +1,5 @@
-name: geelab_flutter_plugin_example
-description: "Demonstrates how to use the geelab_flutter_plugin plugin."
+name: geelab_captcha_flutter_plugin_example
+description: "Demonstrates how to use the geelab_captcha_flutter_plugin plugin."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -17,9 +17,9 @@ dependencies:
   flutter:
     sdk: flutter
 
-  geelab_flutter_plugin:
+  geelab_captcha_flutter_plugin:
     # When depending on this package from a real application you should use:
-    #   geelab_flutter_plugin: ^x.y.z
+    #   geelab_captcha_flutter_plugin: ^x.y.z
     # See https://dart.dev/tools/pub/dependencies#version-constraints
     # The example app is bundled with the plugin so we use a path dependency on
     # the parent directory to use the current plugin's version.

@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'dart:async';
 
 import 'package:flutter/services.dart';
-import 'package:geelab_flutter_plugin/geelab_flutter_plugin.dart';
-import 'package:geelab_flutter_plugin/geelab_session_configuration.dart';
+import 'package:geelab_captcha_flutter_plugin/geelab_captcha_flutter_plugin.dart';
+import 'package:geelab_captcha_flutter_plugin/geelab_session_configuration.dart';
 
 void main() {
   runApp(const MyApp());
@@ -22,7 +22,7 @@ class _MyAppState extends State<MyApp> {
   String _status = '请输入 captcha ID 后开始验证';
   final List<String> _events = <String>[];
   final _captchaIdController = TextEditingController();
-  GeeLabFlutterPlugin? _captcha;
+  GeelabCaptchaFlutterPlugin? _captcha;
 
   @override
   void initState() {
@@ -34,7 +34,7 @@ class _MyAppState extends State<MyApp> {
   // Platform messages are asynchronous, so we initialize in an async method.
   Future<void> initPlatformState() async {
     String platformVersion;
-    platformVersion = await GeeLabFlutterPlugin.platformVersion ?? 'Unknown platform version';
+    platformVersion = await GeelabCaptchaFlutterPlugin.platformVersion ?? 'Unknown platform version';
 
     // If the widget was removed from the tree while the asynchronous platform
     // message was in flight, we want to discard the reply rather than calling
@@ -63,7 +63,7 @@ class _MyAppState extends State<MyApp> {
 
     _captcha?.close();
     final configuration = GeeLabSessionConfiguration()..logEnable = false;
-    _captcha = GeeLabFlutterPlugin(captchaId, configuration)
+    _captcha = GeelabCaptchaFlutterPlugin(captchaId, configuration)
       ..addEventHandler(
         onShow: (_) => _recordEvent('验证码已展示'),
         onResult: (event) => _recordEvent('验证结果: $event'),

@@ -1,4 +1,4 @@
-package tech.geelab.captcha.geelab_flutter_plugin
+package tech.geelab.captcha.geelab_captcha_flutter_plugin
 
 import android.app.Activity
 import android.content.Context
@@ -15,13 +15,13 @@ import org.json.JSONObject
 import tech.geelab.captcha.GeelabCaptchaClient
 import tech.geelab.captcha.GeelabCaptchaConfig
 
-class GeelabFlutterPlugin : FlutterPlugin, MethodCallHandler, ActivityAware {
+class GeelabCaptchaFlutterPlugin : FlutterPlugin, MethodCallHandler, ActivityAware {
   private var activity: Activity? = null
   private lateinit var channel: MethodChannel
   private var captchaClient: GeelabCaptchaClient? = null
 
   override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
-    channel = MethodChannel(binding.binaryMessenger, "geelab_flutter_plugin")
+    channel = MethodChannel(binding.binaryMessenger, "geelab_captcha_flutter_plugin")
     channel.setMethodCallHandler(this)
   }
 

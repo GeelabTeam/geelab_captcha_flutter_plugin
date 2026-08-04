@@ -8,7 +8,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:geelab_flutter_plugin_example/main.dart';
+import 'package:geelab_captcha_flutter_plugin_example/main.dart';
 
 void main() {
   testWidgets('shows CAPTCHA verification controls', (WidgetTester tester) async {

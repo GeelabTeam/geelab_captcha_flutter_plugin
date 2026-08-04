@@ -1,4 +1,4 @@
-group = "tech.geelab.captcha.geelab_flutter_plugin"
+group = "tech.geelab.captcha.geelab_captcha_flutter_plugin"
 version = "1.0-SNAPSHOT"
 
 buildscript {
@@ -29,7 +29,7 @@ dependencies {
 }
 
 android {
-    namespace = "tech.geelab.captcha.geelab_flutter_plugin"
+    namespace = "tech.geelab.captcha.geelab_captcha_flutter_plugin"
 
     compileSdk = 35
 

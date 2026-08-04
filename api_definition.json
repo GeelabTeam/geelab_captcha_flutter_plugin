@@ -1,9 +1,9 @@
 {
   "pluginInfo": {
-    "name": "geelab_flutter_plugin",
+    "name": "geelab_captcha_flutter_plugin",
     "version": "0.0.1",
     "description": "Flutter bridge for GeeLab CAPTCHA SDK",
-    "channel": "geelab_flutter_plugin",
+    "channel": "geelab_captcha_flutter_plugin",
     "androidMinSdk": 21,
     "iosMinVersion": "9.0"
   },

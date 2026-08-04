@@ -1,5 +1,5 @@
 #import <Flutter/Flutter.h>
 #import <GeeLabCaptcha/GeeLabCaptcha.h>
 
-@interface GeelabFlutterPlugin : NSObject<FlutterPlugin>
+@interface GeelabCaptchaFlutterPlugin : NSObject<FlutterPlugin>
 @end
